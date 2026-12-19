@@ -31,7 +31,11 @@ navLinks.forEach(function(link) {
         link.classList.add("active");
         target.classList.add("active");
 
-        window.scrollTo(0, 0);
+        // Плавная прокрутка к основному содержимому
+        document.querySelector(".main-content").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
 
     });
 
