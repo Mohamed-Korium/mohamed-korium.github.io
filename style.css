@@ -1,0 +1,843 @@
+/* Цветовая палитра сайта */
+:root {
+    --background: #121212;
+    --panel: #1c1c1e;
+    --card: #252527;
+    --accent: #d4b77a;
+    --accent-hover: #ead3a0;
+    --heading: #f5f5f5;
+    --text: #b8b8bd;
+    --border: #333336;
+}
+
+/* Общие настройки сайта */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background);
+    color: var(--heading);
+    line-height: 1.6;
+}
+
+/* Основной контейнер */
+.container {
+    max-width: 1250px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 30px;
+}
+
+/* Боковая панель */
+.sidebar {
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+    align-self: start;
+    position: sticky;
+    top: 30px;
+}
+
+/* Фотография профиля */
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+/* Имя */
+.sidebar h1 {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+/* Professional title */
+.profession {
+    display: inline-block;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Контактные данные */
+.contacts {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+/* Кнопка скачивания резюме */
+.cv-button {
+    display: block;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: var(--accent);
+    color: var(--background);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cv-button:hover {
+    background-color: var(--accent-hover);
+}
+
+/* Основная часть сайта */
+.main-content {
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 30px;
+    min-width: 0;
+    min-height: 500px;
+}
+
+/* Навигационное меню */
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 8px;
+    margin-bottom: 35px;
+}
+
+/* Ссылки меню */
+.navigation a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 12px;
+    border-radius: 8px;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+/* Наведение на пункт меню */
+.navigation a:hover {
+    color: var(--accent);
+    background-color: var(--border);
+}
+
+/* Заголовки разделов */
+section h2 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+    margin-bottom: 30px;
+}
+
+/* Декоративная линия под заголовком */
+section h2::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 4px;
+    background-color: var(--accent);
+    border-radius: 4px;
+    margin-top: 15px;
+}
+
+/* Раздел About me */
+.about p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* Подзаголовок */
+.about h3 {
+    font-size: 24px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+/* Карточки профессиональных навыков */
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.expertise-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.expertise-card h4 {
+    color: var(--accent);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.expertise-card p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.expertise-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+/* Иконки профессиональных навыков */
+.expertise-card i {
+    font-size: 30px;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.contacts i {
+    color: var(--accent);
+    margin-right: 8px;
+}
+
+/* Professional experience */
+.experience {
+    margin-top: 40px;
+}
+
+/* Хронологическая линия */
+.timeline {
+    border-left: 2px solid var(--accent);
+    margin-left: 10px;
+    padding-left: 30px;
+}
+
+/* Отдельное место работы */
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+/* Точка на хронологической линии */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -37px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    background-color: var(--accent);
+    border-radius: 50%;
+}
+
+.timeline-item h3 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.timeline-item h4 {
+    color: var(--text);
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.timeline-date {
+    display: block;
+    color: var(--accent);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.timeline-item ul {
+    padding-left: 20px;
+    color: var(--text);
+}
+
+.timeline-item li {
+    margin-bottom: 8px;
+}
+
+/* Переключение разделов */
+.main-content > section {
+    display: none;
+    margin-top: 0;
+}
+
+/* Активный раздел */
+.main-content > section.active {
+    display: block;
+    animation: fadeIn 0.35s ease;
+}
+
+/* Анимация появления */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Отключение анимации по настройкам пользователя */
+@media (prefers-reduced-motion: reduce) {
+    .main-content > section.active {
+        animation: none;
+    }
+}
+
+/* Активный пункт меню */
+.navigation a.active {
+    color: var(--background);
+    background-color: var(--accent);
+    font-weight: 600;
+}
+
+/* Карточки проектов */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+.project-card i {
+    color: var(--accent);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.project-card p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.project-card .project-category {
+    color: var(--accent);
+}
+
+/* Результаты проектов */
+.project-results {
+    border-left: 3px solid var(--accent);
+    padding-left: 12px;
+    margin: 20px 0;
+}
+
+/* Использованные технологии */
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.technologies span {
+    background-color: var(--border);
+    color: var(--accent);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* Scientific publications */
+.publications-intro {
+    color: var(--text);
+    margin-bottom: 30px;
+}
+
+/* Список публикаций */
+.publication-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Карточка публикации */
+.publication-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    transition: border-color 0.3s;
+}
+
+.publication-card:hover {
+    border-color: var(--accent);
+}
+
+.publication-year {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.publication-card h3 {
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.publication-authors {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.publication-journal {
+    color: var(--accent);
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Ссылки на публикации */
+.publication-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.publication-links a {
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    padding: 6px 15px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.publication-links a:hover {
+    background-color: var(--accent);
+    color: var(--background);
+}
+
+/* Education */
+.education .timeline-item p {
+    color: var(--text);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* Technical Skills */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+.skill-card i {
+    color: var(--accent);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+/* Teaching */
+.teaching .timeline-item p {
+    color: var(--text);
+    font-size: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* Contact */
+.contact-intro {
+    color: var(--text);
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+.contact-card i {
+    color: var(--accent);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.contact-card a {
+    color: var(--text);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    color: var(--accent);
+}
+
+.contact-card p {
+    color: var(--text);
+}
+
+/* Professional links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 19px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+    transform: translateY(-3px);
+}
+
+.cv-button i {
+    margin-right: 8px;
+}
+
+/* Адаптация под планшеты */
+@media (max-width: 1024px) {
+
+    .container {
+        grid-template-columns: 1fr;
+        margin: 30px auto;
+        gap: 20px;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .main-content {
+        padding: 25px;
+    }
+
+    .cv-button {
+        max-width: 280px;
+        margin: 25px auto 0;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 8px;
+    }
+
+}
+
+/* Адаптация под телефоны */
+@media (max-width: 600px) {
+
+    .container {
+        margin: 15px auto;
+        padding: 0 12px;
+        gap: 15px;
+    }
+
+    .sidebar {
+        padding: 25px 15px;
+        border-radius: 15px;
+    }
+
+    .main-content {
+        padding: 18px;
+        border-radius: 15px;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 170px;
+    }
+
+    .sidebar h1 {
+        font-size: 24px;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .navigation {
+        gap: 4px;
+        padding: 6px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .expertise-grid,
+    .projects-grid,
+    .skills-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .expertise-card,
+    .project-card,
+    .skill-card,
+    .contact-card,
+    .publication-card {
+        padding: 20px;
+    }
+
+    .timeline-item h3 {
+        font-size: 18px;
+    }
+
+}
+
+/* Исправление ширины на мобильных устройствах */
+@media (max-width: 600px) {
+
+    .container {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .sidebar,
+    .main-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .expertise-grid,
+    .projects-grid,
+    .skills-grid,
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+
+    .profession {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .navigation a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+}
+
+/* Доступность при навигации с клавиатуры */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* Учет настроек пользователя */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+/* Key Achievements */
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.achievement-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.achievement-card h4 {
+    color: var(--accent);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.achievement-card p {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+.achievement-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+/* Адаптация блока достижений */
+@media (max-width: 600px) {
+
+    .achievements-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .achievement-card {
+        padding: 20px 10px;
+    }
+
+    .achievement-card h4 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 350px) {
+
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Результаты исследовательских проектов */
+.project-results {
+    background-color: var(--panel);
+    border-radius: 0 8px 8px 0;
+    padding: 15px;
+}
+
+.project-results p {
+    color: var(--heading);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.project-results p:last-child {
+    margin-bottom: 0;
+}
+
+/* Выделение имени Mohamed в списке авторов */
+.publication-authors strong {
+    color: var(--heading);
+    font-weight: 600;
+}
+
+/* Кнопка Google Scholar */
+.scholar-button {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: var(--card);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.scholar-button:hover {
+    background-color: var(--accent);
+    color: var(--background);
+}
+
+.scholar-button i {
+    margin-right: 8px;
+}
+
+
+
